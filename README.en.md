@@ -1,5 +1,7 @@
 # SuQing's Music Albums
 
+[简体中文](README.md) · [English](README.en.md)
+
 1.1.2-rc.1 picks up dragged media from the ground or another container before inserting it into a True Music player.
 
 ## 42.22.2 offline compatibility candidate

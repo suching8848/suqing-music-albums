@@ -1,5 +1,7 @@
 # 蘇清的音乐专辑 / SuQing's Music Albums
 
+[简体中文](README.md) · [English](README.en.md)
+
 1.1.2-rc.1 修复从地面和其他容器拖入 True Music 播放器。角色会先拾取介质，再前往设备插入。
 
 ## 42.22.2 离线适配候选
@@ -8,7 +10,7 @@
 
 2026-11-03 已公开发布：[创意工坊 3832881848](https://steamcommunity.com/sharedfiles/filedetails/?id=3832881848) · [Git 源码](https://github.com/suching8848/suqing-music-albums)。上传回调与公开查询已核验；发布状态与个人安装及游戏内验收分别记录。 音乐实际听感、僵尸反应及新美术显示仍待用户验收。
 
-单人扩展，Mod ID `SuQingMusicCollections`，版本 1.1.0，适用 B42.21，依赖当前 True Music B42（`truemusic`，工坊 3397198968）。展示名改为“蘇清的音乐专辑”，目录、Mod ID、物品 ID 和 schema 1 均保持不变。复用已安装的四个音乐包及其原始 Ogg 音源；不包含、下载或重编码音源，不修改 Workshop 原件。来源和权利范围见 [NOTICE.md](NOTICE.md)，英文说明见 [README.en.md](README.en.md)。
+单人扩展，Mod ID `SuQingMusicCollections`，版本 1.1.0，适用 B42.21，依赖当前 True Music B42（`truemusic`，工坊 3397198968）。展示名改为“蘇清的音乐专辑”，目录、Mod ID、物品 ID 和 schema 1 均保持不变。复用已安装的四个音乐包及其原始 Ogg 音源；不包含、下载或重编码音源，不修改 Workshop 原件。来源和权利范围见 [NOTICE.md](NOTICE.md)。
 
 已适配的音乐包为 GIRLS BAND CRY（3554671997）、Poppin'Party（3585009083）、MyGO!!!!! / Ave Mujica（3585014312）、Roselia（3654879576），另识别基础主题曲磁带和黑胶。按需安装并启用想使用的音乐包，缺少的包不会提供其歌曲及可刷新的精选集；不自动导入其他任意 True Music 音乐包。现有 `Codex_TrueMusic_Headphones_4221` 为可选兼容子补丁，当前上游组合的离线回归分别覆盖启用和未启用两种情况。
 
