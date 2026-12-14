@@ -1,0 +1,16 @@
+{
+  "app_id": 108600,
+  "workshop_id": "3832881848",
+  "version": "1.1.2-rc.1+b42.23.0",
+  "workshop_manifest": "7429051482803845897",
+  "content_tree_sha256": "fe9dcd6e7eaba80972bc5bb7fbaa75487b7e47e4d4afcef9992935790f04323f",
+  "mod_versions": {
+    "SuQingMusicCollections": "1.1.2-rc.1"
+  },
+  "content_bytes": 2646095,
+  "content_file_count": 41,
+  "verified_at_bjt": "2026-12-15 00:21:18",
+  "published_at_bjt": "2026-12-15 00:19:06",
+  "anonymous_download_matches": true,
+  "in_game_tested": false
+}

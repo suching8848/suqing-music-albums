@@ -2,6 +2,16 @@
 
 [简体中文](README.md) · [English](README.en.md)
 
+## B42.23.0 · 2026-12-15
+
+[3832881848 · 1.1.2-rc.1+b42.23.0](https://steamcommunity.com/sharedfiles/filedetails/?id=3832881848) · [SHA-256](publishing/42.23.0-3832881848.json)
+
+Adds a 42.23.0 branch with the existing Mod IDs and keeps previous builds. Keeps existing albums and audio sources.Version selection, Lua and configuration were checked offline. In-game checks are pending.
+
+The [branch manifest](publishing/branches-42.23.0.json) lists Workshop file hashes. Install the complete release from the original Workshop page linked above. Some assets and compiled files are distributed in the Workshop package only.
+
+---
+
 1.1.2-rc.1 picks up dragged media from the ground or another container before inserting it into a True Music player.
 
 ## 42.22.2 offline compatibility candidate
