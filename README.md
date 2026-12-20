@@ -2,6 +2,16 @@
 
 [简体中文](README.md) · [English](README.en.md)
 
+## B42.23.0 · 2026-12-20
+
+[1.2.0-rc.1](https://steamcommunity.com/sharedfiles/filedetails/?id=3832881848) · [发布核验](publishing/42.23.0-3832881848.json)
+
+新增可选的 New Music 播放器支持。仍需 True Music 和原曲包。退带时保留歌单和单曲来源，更新或停用前请先退带。
+
+Steam 匿名下载已逐文件核对。离线检查通过，实机待验。完整游戏文件从工坊获取。[分支清单](publishing/branches-42.23.0.json)
+
+## 历史版本及使用说明
+
 ## B42.23.0 · 2026-12-15
 
 [3832881848 · 1.1.2-rc.1+b42.23.0](https://steamcommunity.com/sharedfiles/filedetails/?id=3832881848) · [SHA-256](publishing/42.23.0-3832881848.json)

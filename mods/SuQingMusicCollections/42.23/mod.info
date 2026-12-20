@@ -1,10 +1,12 @@
-name=蘇清的音乐专辑
+name=SuQing's Music Albums
+namezh=蘇清的音乐专辑
 id=SuQingMusicCollections
 author=蘇清
-modversion=1.1.2-rc.1
+modversion=1.2.0-rc.1
 require=truemusic
 loadModAfter=truemusic,Codex_TrueMusic_Headphones_4221,GIRLS BAND CRY Music,Poppin'Party music b42,Anime music b42,Roselia Music
-description=单人音乐合集：在原磁带与黑胶刷新处搜刮歌手精选专辑，或跨歌手整理已有单曲为自制专辑；同介质即可，重量等于原版单张。歌单整合进设备选项，支持点播、顺序、循环与随机。修复中日文标题编码，保留旧合集及来源。随身听使用本地耳机收听，不产生公共播放记录和引怪声事件。复用现有音源，不修改Workshop文件。
+description=Single-player albums for True Music. Collect curated tapes and records or combine singles of the same format. Optional New Music support preserves your playlist and source items on ejection. Eject albums before disabling or updating. Requires the original music packs.
+descriptionzh=单人模式下搜集磁带和黑胶精选专辑，或把同介质单曲整理成自选合集。依赖 True Music 和原曲包，可选用 New Music 设备播放。退带保留歌单与单曲来源，更新或停用前请先退带。
 poster=poster.png
 icon=icon.png
 versionMin=42.23.0

@@ -6,29 +6,37 @@
         "sha256": "e5bdde5eb81a97cf43863ac83d85b3551df18336fa30441303e3b1c100eee9b2",
         "bytes": 115934
       },
-      "mod.info": {
-        "sha256": "c8427e6835f432b566eb709e8c57f578011be101cce6aa8335bdc988b633e03a",
-        "bytes": 761
+      "media/lua/client/SQMusic/Context.lua": {
+        "sha256": "b8836cd4d010461fedf500daa2a223f8018316ae7b6bf99d96750fbce4848cfe",
+        "bytes": 3148
       },
-      "poster.png": {
-        "sha256": "37a2ac2d2635b51252a5c27a24c82d896ae904c396df54a627e2999916066a1f",
-        "bytes": 693964
+      "media/lua/client/SQMusic/ExchangeAction.lua": {
+        "sha256": "2f0d6ec8f1f1e85836050009c808ff3b9a438a665e588f14647331525fd6cb40",
+        "bytes": 1533
       },
-      "media/scripts/SQM_Items.txt": {
-        "sha256": "c0e5c0e1f9e9e34d6eebc756d8d450e3d7c4d5326439aa8ab79cafb27dcc0f11",
-        "bytes": 4867
+      "media/lua/client/SQMusic/NewMusic.lua": {
+        "sha256": "d7282375eb5ff41c1bec22ec495f600cc61c8dc166af824d41685e5bef5d1c27",
+        "bytes": 14402
       },
-      "media/scripts/SQM_Sounds.txt": {
-        "sha256": "e51073a1241e7c488e45cbebf92d2e35370c33cd8bde910f1caebcd3986e2933",
-        "bytes": 158401
+      "media/lua/client/SQMusic/NewMusicDurations.lua": {
+        "sha256": "75c690dcf1be89d839f50328306fec5c422619c2f1b10618b899f38bb4a2d048",
+        "bytes": 21975
       },
-      "media/textures/Item_SQM_CassetteAlbum.png": {
-        "sha256": "685265e05dd5b46525c0f88e550f01d1719760fae05f712639b6519cd1c649a5",
-        "bytes": 6581
+      "media/lua/client/SQMusic/Playback.lua": {
+        "sha256": "1db470c746d322e128c9308d68e7e35e66f260589723275cd4a7ac1c7eead816",
+        "bytes": 24953
       },
-      "media/textures/Item_SQM_VinylAlbum.png": {
-        "sha256": "c0585e726fcb8cb4feaf6c3fe3d14158cacb81ca7b2c2363897a42d1d2c0c570",
-        "bytes": 3908
+      "media/lua/client/SQMusic/PlaylistPanel.lua": {
+        "sha256": "53de7d7a1046622d1136fb66c26d159c913746b373e4df0b74d71c72fd3c1618",
+        "bytes": 13852
+      },
+      "media/lua/client/SQMusic/Window.lua": {
+        "sha256": "2c18d35f08b0e78b933e497b0b78bd3901280512ec01f7a9694f0f6c018e694e",
+        "bytes": 3104
+      },
+      "media/lua/server/SQMusic/Loot.lua": {
+        "sha256": "dc250cdcc253c4c8280c0cf292ea63fc1a5d5f015b49c5ab325608a63653ce55",
+        "bytes": 8387
       },
       "media/lua/shared/SQMusic/Catalog.lua": {
         "sha256": "e5b2ab8d061bf3c6a8aec51e4d7c2ebd9d283cf0a8069c6f08e146ef6e16f3fe",
@@ -58,29 +66,29 @@
         "sha256": "b85023748e967ea8e4d10fd1ce7469a846b5b706bca21b1875ef9893a2ebc1a1",
         "bytes": 2816
       },
-      "media/lua/server/SQMusic/Loot.lua": {
-        "sha256": "dc250cdcc253c4c8280c0cf292ea63fc1a5d5f015b49c5ab325608a63653ce55",
-        "bytes": 8387
+      "media/scripts/SQM_Items.txt": {
+        "sha256": "c0e5c0e1f9e9e34d6eebc756d8d450e3d7c4d5326439aa8ab79cafb27dcc0f11",
+        "bytes": 4867
       },
-      "media/lua/client/SQMusic/Context.lua": {
-        "sha256": "b8836cd4d010461fedf500daa2a223f8018316ae7b6bf99d96750fbce4848cfe",
-        "bytes": 3148
+      "media/scripts/SQM_Sounds.txt": {
+        "sha256": "e51073a1241e7c488e45cbebf92d2e35370c33cd8bde910f1caebcd3986e2933",
+        "bytes": 158401
       },
-      "media/lua/client/SQMusic/ExchangeAction.lua": {
-        "sha256": "2f0d6ec8f1f1e85836050009c808ff3b9a438a665e588f14647331525fd6cb40",
-        "bytes": 1533
+      "media/textures/Item_SQM_CassetteAlbum.png": {
+        "sha256": "685265e05dd5b46525c0f88e550f01d1719760fae05f712639b6519cd1c649a5",
+        "bytes": 6581
       },
-      "media/lua/client/SQMusic/Playback.lua": {
-        "sha256": "1db470c746d322e128c9308d68e7e35e66f260589723275cd4a7ac1c7eead816",
-        "bytes": 24953
+      "media/textures/Item_SQM_VinylAlbum.png": {
+        "sha256": "c0585e726fcb8cb4feaf6c3fe3d14158cacb81ca7b2c2363897a42d1d2c0c570",
+        "bytes": 3908
       },
-      "media/lua/client/SQMusic/PlaylistPanel.lua": {
-        "sha256": "53de7d7a1046622d1136fb66c26d159c913746b373e4df0b74d71c72fd3c1618",
-        "bytes": 13852
+      "mod.info": {
+        "sha256": "19778b48372bd1c36f4b5be4a560fc8403c74b98381e998ff0aa4388d755ff93",
+        "bytes": 864
       },
-      "media/lua/client/SQMusic/Window.lua": {
-        "sha256": "2c18d35f08b0e78b933e497b0b78bd3901280512ec01f7a9694f0f6c018e694e",
-        "bytes": 3104
+      "poster.png": {
+        "sha256": "37a2ac2d2635b51252a5c27a24c82d896ae904c396df54a627e2999916066a1f",
+        "bytes": 693964
       }
     }
   }

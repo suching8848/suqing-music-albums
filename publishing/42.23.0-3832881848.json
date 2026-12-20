@@ -1,16 +1,31 @@
 {
   "app_id": 108600,
   "workshop_id": "3832881848",
-  "version": "1.1.2-rc.1+b42.23.0",
-  "workshop_manifest": "7429051482803845897",
-  "content_tree_sha256": "fe9dcd6e7eaba80972bc5bb7fbaa75487b7e47e4d4afcef9992935790f04323f",
+  "version": "1.2.0-rc.1",
+  "workshop_manifest": "8465926606288716340",
+  "content_tree_sha256": "ecef2c96a84bc91a75dea1f1d18366a1a30882e8b94a718235dfd124db07ca79",
   "mod_versions": {
-    "SuQingMusicCollections": "1.1.2-rc.1"
+    "SuQingMusicCollections": "1.2.0-rc.1"
   },
-  "content_bytes": 2646095,
-  "content_file_count": 41,
-  "verified_at_bjt": "2026-12-15 00:21:18",
-  "published_at_bjt": "2026-12-15 00:19:06",
+  "content_bytes": 2682575,
+  "content_file_count": 43,
+  "verified_at_bjt": "2026-12-20T12:25:33+08:00",
+  "published_at_bjt": "2026-12-20T12:21:11+08:00",
   "anonymous_download_matches": true,
-  "in_game_tested": false
+  "in_game_tested": false,
+  "previous_workshop_manifest": "7429051482803845897",
+  "changed_mod_ids": [
+    "SuQingMusicCollections"
+  ],
+  "changed_files": [
+    "mods/SuQingMusicCollections/42.23/media/lua/client/SQMusic/NewMusic.lua",
+    "mods/SuQingMusicCollections/42.23/media/lua/client/SQMusic/NewMusicDurations.lua",
+    "mods/SuQingMusicCollections/42.23/mod.info"
+  ],
+  "added_mod_ids": [],
+  "workshop_description_sha256": "dcc3b4ae4f21fc2282734d3b2b6fc584d0ebb525277a4206b8b28e1219f37e2d",
+  "offline_tests": {
+    "lua_compilation": true,
+    "json_parsing": true
+  }
 }

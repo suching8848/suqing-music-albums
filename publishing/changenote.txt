@@ -1,2 +1,4 @@
-1.1.2-rc.1 修复从地面和其他容器拖入 True Music 播放器。角色会先拾取介质，再前往设备插入。
-1.1.2-rc.1 picks up dragged media from the ground or another container before inserting it into a True Music player.
+1.2.0-rc.1 · B42.23.0
+新增可选的 New Music 播放器支持。仍需 True Music 和原曲包。退带时保留歌单和单曲来源，更新或停用前请先退带。
+Adds optional New Music playback. True Music and the original music packs are still required. Ejecting preserves the playlist and source tracks. Eject albums before updating or disabling.
+离线检查通过，实机待验。 / Offline checks passed. In-game testing pending.

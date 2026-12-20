@@ -2,6 +2,16 @@
 
 [简体中文](README.md) · [English](README.en.md)
 
+## B42.23.0 · 2026-12-20
+
+[1.2.0-rc.1](https://steamcommunity.com/sharedfiles/filedetails/?id=3832881848) · [Release verification](publishing/42.23.0-3832881848.json)
+
+Adds optional New Music playback. True Music and the original music packs are still required. Ejecting preserves the playlist and source tracks. Eject albums before updating or disabling.
+
+Verified the anonymous Steam download file by file. Offline checks passed. In-game testing is pending. Get the complete runtime from the Workshop. [Branch manifest](publishing/branches-42.23.0.json)
+
+## Earlier releases and usage notes
+
 ## B42.23.0 · 2026-12-15
 
 [3832881848 · 1.1.2-rc.1+b42.23.0](https://steamcommunity.com/sharedfiles/filedetails/?id=3832881848) · [SHA-256](publishing/42.23.0-3832881848.json)
